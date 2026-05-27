@@ -25,8 +25,6 @@ Profissional em transição para a Engenharia de Software (Back-end/Java), unind
   ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
   ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
   ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
@@ -55,16 +53,4 @@ Profissional em transição para a Engenharia de Software (Back-end/Java), unind
 * **Análise e Desenvolvimento de Sistemas (ADS)** — Universidade Cruzeiro do Sul 
 
 ---
-
-## 📊 GitHub Stats
-
----
-
-## 📫 Vamos nos conectar!
-
-<div align="center">
-  
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN-AQUI" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:SEU-EMAIL-AQUI@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
 </div>
